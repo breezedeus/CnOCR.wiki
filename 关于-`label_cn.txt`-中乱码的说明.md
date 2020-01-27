@@ -1,4 +1,4 @@
- `label_cn.txt` 中出现一些看着是乱码的label，如下：
+ [label_cn.txt](https://github.com/breezedeus/cnocr/blob/master/examples/label_cn.txt) 中出现一些看着是乱码的label，如下：
 
 ![异常labels](https://github.com/breezedeus/cnocr/blob/master/docs/abnormal_labels0.png)
 
